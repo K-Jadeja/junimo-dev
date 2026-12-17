@@ -46,6 +46,12 @@ export const projects: Project[] = [
     url: "https://remalt.com",
     description: "A collaborative visual AI workspace for turning ideas, research and content into connected, reusable workflows.",
     overview: "Remalt brings the messy beginning of a creative project into one visual surface: research, notes, media, AI agents and the workflows that connect them.",
+    details: [
+      {
+        heading: "ChatGPT and Claude connector",
+        copy: "I built Remalt's connector for ChatGPT, Claude and Cursor, the feature our AppSumo customers asked for most: OAuth sign-in, a permission screen, and tools that read a customer's boards and brand voice and save work back.",
+      },
+    ],
     media: {
       type: "image",
       src: "/projects/remalt/remalt-public.webp",
@@ -81,7 +87,7 @@ export const projects: Project[] = [
     eyebrow: "AI clipping and video looks",
     role: "Independent Product Builder / AI Engineer",
     homeRole: "Product Builder / AI Engineer",
-    status: "Closed beta",
+    status: "Live",
     year: "2025–Present",
     homeDescription: "AI clips with captions and illustrated video looks",
     url: "https://mossclip.com/en/looks",
@@ -95,7 +101,7 @@ export const projects: Project[] = [
       },
       {
         heading: "Product",
-        copy: "I own the product direction, visual style, engineering and beta rollout. I’ve recruited a small Discord community with active beta testers and built Discord-based onboarding and account access. The community gives me a direct way to support first use, collect clip feedback and test product decisions with people who have real recordings to work on.",
+        copy: "I own the product, design, engineering, pricing and growth. Mossclip reached 530+ users in 67 countries in 80 days with no ad spend, and ChatGPT is its biggest source of sign-ups.",
       },
     ],
     media: {
